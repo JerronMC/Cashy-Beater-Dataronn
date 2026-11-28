@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>Cashy Beater 2.0.0</title>
-<meta name="description" content="Cashy Beater 2.0.0 — earn Cashy, level up, and climb the ranks. By DataRonn.">
+<title>Cashy Beater</title>
+<meta name="description" content="Earn Cashy, climb the leaderboard, become King. By Dadasaves.">
 <meta name="theme-color" content="#070b14">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -47,7 +47,6 @@
   <symbol id="i-box" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"/></symbol>
   <symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></symbol>
   <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-5.5a9 9 0 0 1-.9-4A8.5 8.5 0 0 1 12.5 3H13a8.5 8.5 0 0 1 8 8v.5Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></symbol>
   <symbol id="i-trend" viewBox="0 0 24 24"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></symbol>
   <symbol id="i-hand" viewBox="0 0 24 24"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></symbol>
 </svg>
@@ -60,7 +59,7 @@
     <div class="auth-wrap">
       <img class="logo-big" src="logo.svg" alt="Cashy Beater logo">
       <h1>Cashy <span>Beater</span></h1>
-      <p class="sub">Earn Cashy. Level up. Reach <b class="gold">#1 Highest</b>.</p>
+      <p class="sub">Earn Cashy. Beat everyone. Become <b class="gold">King</b>.</p>
 
       <div class="seg" role="tablist">
         <button class="on" data-auth="login" type="button">Login</button>
@@ -72,14 +71,14 @@
           <input id="fUser" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="14" placeholder="3–14 letters, numbers, _" required>
         </label>
         <label>Password
-          <input id="fPass" name="password" type="password" autocomplete="current-password" maxlength="64" placeholder="Your password" required>
+          <input id="fPass" name="password" type="password" autocomplete="current-password" maxlength="40" placeholder="at least 4 characters" required>
         </label>
         <div id="authErr" class="err" role="alert"></div>
         <button id="authBtn" class="btn primary" type="submit">Login</button>
       </form>
 
       <div id="modeNote" class="mode-note"></div>
-      <div class="by">Version 2.0.0 · by <b>DataRonn</b></div>
+      <div class="by">by <b>Dadasaves</b></div>
     </div>
   </section>
 
@@ -116,9 +115,6 @@
       <!-- BOARD -->
       <section class="tab" id="tab-board"><div id="boardBox"></div></section>
 
-      <!-- COMMUNITY -->
-      <section class="tab" id="tab-community"><div id="communityBox"></div></section>
-
       <!-- ME -->
       <section class="tab" id="tab-me"><div id="meBox"></div></section>
     </main>
@@ -128,7 +124,6 @@
       <button data-tab="tasks"><svg class="i"><use href="#i-tasks"/></svg><span>Tasks</span><i id="taskDot" class="dot hidden"></i></button>
       <button data-tab="shop"><svg class="i"><use href="#i-store"/></svg><span>Shop</span></button>
       <button data-tab="board"><svg class="i"><use href="#i-trophy"/></svg><span>Ranks</span></button>
-      <button data-tab="community"><svg class="i"><use href="#i-chat"/></svg><span>Social</span></button>
       <button data-tab="me"><svg class="i"><use href="#i-user"/></svg><span>Me</span></button>
     </nav>
   </section>

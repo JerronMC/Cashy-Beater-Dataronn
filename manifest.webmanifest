@@ -1,7 +1,7 @@
 {
   "name": "Cashy Beater",
   "short_name": "Cashy Beater",
-  "description": "Cashy Beater 2.0.0 — earn Cashy, level up, and climb the ranks. By DataRonn.",
+  "description": "Earn Cashy, climb the leaderboard, become King. By Dadasaves.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
